@@ -59,8 +59,9 @@ Cooperation Projects:  <a href="https://github.com/megvii-research/CVPR2023-DMVF
 
 <details>
 <summary>Full News Timeline</summary>
-
-2026.09 - [Step 5 preview](https://github.com/stepfun-ai/Step-5-Preview). Working toward next release. My publications have received 1,800 citations on [Google Scholar](https://scholar.google.com/citations?user=zJEkaG8AAAAJ&hl=en).
+2026.11 - My publications have received 2K citations on [Google Scholar](https://scholar.google.com/citations?user=zJEkaG8AAAAJ&hl=en).
+  
+2026.09 - [Step 5 preview](https://github.com/stepfun-ai/Step-5-Preview). Working toward next release. 
 
 2026.04 - [DOCKSMITH](https://arxiv.org/html/2602.00592v2) is accepted by ICML26.
 
