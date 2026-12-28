@@ -6,7 +6,7 @@ I received my B.S. degree from Peking University in 2020. I worked at MEGVII Res
 [P2Oileen](https://github.com/p2oileen) is my wife, as well as my academic partner.
 
 ### Recent News:
-2026.12 - [Step 5](https://www.stepfun.com/step-5). Working toward Step 5 pro. 
+2026.12 - [Step 5](https://www.stepfun.com/step-5). Working toward Step 5 Pro. 
 
 2026.11 - My publications have received 2K citations on [Google Scholar](https://scholar.google.com/citations?user=zJEkaG8AAAAJ&hl=en).
 
