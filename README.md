@@ -16,9 +16,7 @@ I received my B.S. degree from Peking University in 2020. I worked at MEGVII Res
 
 ### Digital hzwer
 
-The pretraining data of my digital self.
-
-A collection of my writings since 2013, covering competitive programming, computer vision, large language models, research and life. [📚 All Writings](https://github.com/hzwer/hzwer/tree/master/writings)
+Pretraining data for my digital self. [📚 All Writings](https://github.com/hzwer/hzwer/tree/master/writings)
 
 ### Main Projects: 
 
