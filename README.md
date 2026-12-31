@@ -14,10 +14,6 @@ I received my B.S. degree from Peking University in 2020. I worked at MEGVII Res
 
 2026.04 - [PaCoRe](https://github.com/stepfun-ai/pacore) is accepted by ACL2026. PaCoRe is a framework that shifts the driver of inference from sequential depth to coordinated parallel breadth, breaking the model context limitation and massively scaling test time compute.
 
-### Digital hzwer
-
-Pretraining data for my digital self. [📚 All Writings](https://github.com/hzwer/hzwer.github.io/tree/main/writings)
-
 ### Main Projects: 
 
 <a href="https://github.com/megvii-research/WACV2024-SAFA">
