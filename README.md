@@ -1,7 +1,7 @@
 ### Hi there 👋
 I received my B.S. degree from Peking University in 2020. I worked at MEGVII Research from 2017 to 2023 (interned for three years). Since 2023, I have been working for [StepFun](https://www.stepfun.com) Foundation Model.
 
-[Google Scholar](https://scholar.google.com/citations?user=zJEkaG8AAAAJ&hl=en), [知乎](https://www.zhihu.com/people/hzwer), [Blog](https://hzwer.github.io/), [Email](mailto:hzwer@pku.edu.cn), [CV](https://drive.google.com/file/d/1P7m9k8YENP4Yi23Vp42bDPIHfWr0qjU-/view?usp=share_link)
+[Google Scholar](https://scholar.google.com/citations?user=zJEkaG8AAAAJ&hl=en), [知乎](https://www.zhihu.com/people/hzwer), [Blog](https://hzwer.github.io/), [Email](mailto:hzwer@pku.edu.cn), [CV](https://hzwer.github.io/cv.html)
 
 [P2Oileen](https://github.com/p2oileen) is my wife, as well as my academic partner.
 
